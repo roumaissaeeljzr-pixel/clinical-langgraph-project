@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+
+# Local app data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# LangGraph local runtime
+.langgraph_api/
+
+# Generated reports and captures
+*.pdf
+*.docx
+tests_captures/*.pdf
+tests_captures/*.png
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,5 @@
+TEST API FLOW : OK
+patient_answers = 5
+physician_treatment_exact = OK
+final_report_markdown = OK
+simulated_patient_answer_absent = OK

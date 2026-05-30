@@ -1,0 +1,26 @@
+{
+  "patient_case": "Patient avec toux, fatigue et fièvre légère depuis 2 jours.",
+  "patient_answers": [
+    {
+      "question": "Depuis quand avez-vous ces symptômes ?",
+      "answer": "Depuis 2 jours."
+    },
+    {
+      "question": "Avez-vous de la fièvre ?",
+      "answer": "Oui, fièvre légère."
+    },
+    {
+      "question": "Avez-vous des difficultés à respirer ?",
+      "answer": "Non."
+    },
+    {
+      "question": "Avez-vous des douleurs importantes ?",
+      "answer": "Non."
+    },
+    {
+      "question": "Avez-vous des antécédents médicaux ou un traitement en cours ?",
+      "answer": "Aucun antécédent connu."
+    }
+  ],
+  "question_count": 5
+}

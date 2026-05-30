@@ -1,0 +1,13 @@
+langgraph
+langgraph-cli[inmem]
+langchain
+langchain-ollama
+fastapi
+uvicorn
+streamlit
+python-dotenv
+pydantic
+mcp
+fastmcp
+pytest
+httpx

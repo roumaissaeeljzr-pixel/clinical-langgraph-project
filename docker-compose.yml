@@ -1,0 +1,27 @@
+services:
+  backend:
+    build: .
+    working_dir: /app/backend
+    command: uvicorn app.api:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    environment:
+      PYTHONPATH: /app/backend
+      CLINICAL_DB_PATH: /app/data/clinical_consultations.db
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+    volumes:
+      - clinical_data:/app/data
+
+  frontend:
+    build: .
+    working_dir: /app
+    command: streamlit run frontend/app.py --server.address=0.0.0.0 --server.port=8501 --server.headless=true
+    ports:
+      - "8501:8501"
+    environment:
+      API_URL: http://backend:8000
+    depends_on:
+      - backend
+
+volumes:
+  clinical_data:

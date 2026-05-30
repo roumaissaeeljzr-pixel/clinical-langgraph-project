@@ -1,0 +1,8 @@
+{
+  "python_version": "3.11",
+  "dependencies": ["./backend"],
+  "graphs": {
+    "clinical_graph": "./backend/app/graph.py:clinical_graph"
+  },
+  "env": ".env"
+}
